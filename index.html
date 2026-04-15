@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <!-- Link to css -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+    <!-- Top Menu -->
+    <nav class="navbar">
+        <div class="logo">
+            <h2>Hospit-AI-lity</h2>
+        </div>
+
+        <div class="mini-menu">
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact Us</a>
+            <button id="openBtn" class="signin-btn">Sign In</button>
+        </div>
+    </nav>    
+
+    <!-- Title -->
+    <div class="title">
+        <h1 style="letter-spacing: 12px;">Bringing hospitality to the future</h1>
+    </div>
+
+    <!-- Main Menu-->
+    <nav class="navmenu">
+        <div class="main-menu">
+            <!-- <a href="#">Home</a> -->
+            <a href="RoboticTech.html">Robotic History</a>
+            <a href="HotelAutomation.html">Hotel Automation</a>
+            <a href="Responsibilities.html">Resposibilities</a>
+            <a href="FutureTrends.html">Future Trends</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="headline">
+            <h2 style="letter-spacing: 12px;">All you need to know about</h2>
+            <h2 class="h2head" style="font-size: 70px;color:#22333b">Hospit-AI-lity</h2>
+            <h3>Where hospitality and robotic come together</h3>
+            <p> Exploring the role of robotics and automation in modern hospitality.
+                A clear, research‑driven look at emerging technologies shaping guest experience.
+                Designed to inform, explain, and inspire understanding of the future of hotels.
+            </p><br>
+            <a href="contactus.html" id="learn-more">Learn More</a>
+        </div>
+        <div class="image">
+            <img src="./img/RoboticHSK.png" alt="Robot 1" class="img1">
+        </div>
+        
+    </header>
+
+    <!-- Content Section -->
+    <section>
+        <br><br><h2 class="h2Index-sec">More information on robotic and its influence in hospitality</h2>
+        <div class="content">
+            <div class="row">
+                <div class="card">
+                    <img src="./img/history.png" alt="History">
+                    <div class="card-text">
+                        <p>Early mechanical engineers like <strong>Hero of Alexandria</strong> (1st century CE) built automated...</p><br><br>
+                        <a href="RoboticTech.html#early">read more</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/robotic.png" alt="Robotic in hotel">
+                    <div class="card-text">
+                        <p>Hotel automation refers to the integration of intelligent systems, robotics,...</p><br><br>
+                        <a href="HotelAutomation.html">read more</a>
+                    </div>
+                </div>
+            <!-- </div>
+            <div class="row"> -->
+                <div class="card">
+                    <img src="./img/ethics.png" alt="Ethics">
+                    <div class="card-text">
+                        <p>Robots should support—not replace—the human workforce. Ethical deployment...</p><br><br>
+                        <a href="Responsibilities.html#replace">read more</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/robtic1.png" alt="Future trend">
+                    <div class="card-text">
+                        <p>The "robot" of the future is often the room itself. IoT-enabled smart rooms act...</p><br><br>
+                        <a href="FutureTrends.html#evolution">read more</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-row">
+                <div class="footer-sector">
+                    <h3><br>Find us online:</h3>
+                    <a href="index.html"><img src="./img/facebook-logo-png-11.png" alt="Facebook"></a>
+                    <a href="index.html"><img src="./img/twitter-x-logo-png-9.png" alt="Twitter"></a>
+                    <a href="index.html"><img src="./img/Insta.png" alt="Instagram"></a>
+                </div>
+                <div class="footer-sector">
+                    <h2>Hospit-AI-lity</h2>
+                    <p>© Copyright 2026 Hospit-AI-lity. All rights reserved.</p>
+                </div>
+                <div class="footer-sector">
+                    <ul>
+                        <li><a href="aboutus.html"> About Us </a></li>
+                        <li><a href="contactus.html"> Contact Us </a></li>
+                        <li><a href="index.html"> Privacy Policy </a></li>
+                        <li><a href="index.html"> Legal Terms </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a target="_blank" href="https://wa.link/jo4dx3">
+        <img class="whats" src="./img/logo-whatsapp-png-image-2.png" alt="Whatsapp logo">
+    </a>
+
+
+    <!-- Modal Pop Up button/menu -->
+    <div id="popup" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn" class="close">&times;</span>
+
+            <h2 class="modal-title">Welcome Back</h2>
+            <p class="subtitle">Access your Hospit-AI-lity dashboard</p>
+
+            <form>
+            <label>Email</label>
+            <input type="email" placeholder="user@example.com" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="••••••••" required>
+
+            <button type="submit" class="login-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="./JS/index.js"></script>
+</body>
+</html>

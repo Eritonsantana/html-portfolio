@@ -1,0 +1,23 @@
+.about-container{
+    margin: 5% 10%;
+    text-align: center;
+}
+
+.aboutus{
+    width: 100%;
+    padding: 50px;
+    border-bottom: #22333b dashed 3px;
+}
+
+.aboutus h2{
+    font-size: 30px;
+    letter-spacing: 5px;
+    color: #22333b;
+}
+
+.aboutus p {
+    font-size: 20px;
+    font-weight: normal;
+    color:#22333b;
+
+}

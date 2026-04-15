@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <!-- Link to css -->
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/contactus.css">
+</head>
+
+<body>
+    <!-- Top Menu -->
+    <nav class="navbar">
+        <div class="logo">
+            <h2>Hospit-AI-lity</h2>
+        </div>
+
+        <div class="mini-menu">
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact Us</a>
+            <button id="openBtn" class="signin-btn">Sign In</button>
+        </div>
+    </nav>    
+
+    <!-- Title -->
+    <div class="title">
+        <h1 style="letter-spacing: 12px;">Bringing hospitality to the future</h1>
+    </div>
+
+    <!-- Main Menu-->
+    <nav class="navmenu">
+        <div class="main-menu">
+            <a href="index.html">Home</a>
+            <a href="RoboticTech.html">Robotic History</a>
+            <a href="HotelAutomation.html">Hotel Automation</a>
+            <a href="Responsibilities.html">Resposibilities</a>
+            <a href="FutureTrends.html">Future Trends</a>
+        </div>
+    </nav>
+
+    <!-- Form Content -->
+    <h2 style="text-align: center;text-decoration: underline;font-size: 36px;"> Let us hear your voice</h2>
+    <form class="contact-form">
+        <p>Please enter your name: </p>
+        <input type="text" required="required">
+        <p>Please enter your email address:</p>
+        <input type="email" required="required" placeholder="ex.: 123@hotmail.com">
+        <p>Enter your enquiry below:</p>
+        <textarea name="comment" cols="12" rows="20" placeholder="Comment here"></textarea>
+        <input type="submit" value="Submit">
+    </form>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <div class="footer-row">
+                <div class="footer-sector">
+                    <h3><br>Find us online:</h3><br>
+                    <a href="index.html"><img src="./img/facebook-logo-png-11.png" alt="Facebook"></a>
+                    <a href="index.html"><img src="./img/twitter-x-logo-png-9.png" alt="Twitter"></a>
+                    <a href="index.html"><img src="./img/Insta.png" alt="Instagram"></a>
+                </div>
+                <div class="footer-sector">
+                    <h2>Hospit-AI-lity</h2>
+                    <p>© Copyright 2026 Hospit-AI-lity. All rights reserved.</p>
+                </div>
+                <div class="footer-sector">
+                    <ul>
+                        <li><a href="aboutus.html"> About Us </a></li>
+                        <li><a href="contactus.html"> Contact Us </a></li>
+                        <li><a href="index.html"> Privacy Policy </a></li>
+                        <li><a href="index.html"> Legal Terms </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a target="_blank" href="https://wa.link/jo4dx3">
+        <img class="whats" src="./img/logo-whatsapp-png-image-2.png" alt="Whatsapp logo">
+    </a>
+
+
+    <!-- Modal Pop Up button/menu -->
+    <div id="popup" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn" class="close">&times;</span>
+
+            <h2 class="modal-title">Welcome Back</h2>
+            <p class="subtitle">Access your Hospit-AI-lity dashboard</p>
+
+            <form>
+            <label>Email</label>
+            <input type="email" placeholder="user@example.com" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="••••••••" required>
+
+            <button type="submit" class="login-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="./JS/index.js"></script>
+</body>
+</html>
